@@ -1,0 +1,19 @@
+{
+    "name": "daily-account",
+    "version": "1.0.0",
+    "description": "日常记账小程序",
+    "main": "main.js",
+    "scripts": {
+        "serve": "uni",
+        "build": "uni build"
+    },
+    "keywords": [
+        "uni-app",
+        "记账"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "vue": "^2.6.11"
+    }
+}
